@@ -1,13 +1,15 @@
+import { asset } from "@/lib/asset";
+
 export const chromeBlobs = {
-  hero: "/decor/chrome-hero.png",
-  blob1: "/decor/chrome-blob-1.png",
-  blob2: "/decor/chrome-blob-2.png",
-  blob3: "/decor/chrome-blob-3.png",
-  accent1: "/decor/chrome-accent-1.png",
-  accent2: "/decor/chrome-accent-2.png",
-  accent3: "/decor/chrome-accent-3.png",
-  accent4: "/decor/chrome-accent-4.png",
-  accent5: "/decor/chrome-accent-5.png",
+  hero: asset("/decor/chrome-hero.png"),
+  blob1: asset("/decor/chrome-blob-1.png"),
+  blob2: asset("/decor/chrome-blob-2.png"),
+  blob3: asset("/decor/chrome-blob-3.png"),
+  accent1: asset("/decor/chrome-accent-1.png"),
+  accent2: asset("/decor/chrome-accent-2.png"),
+  accent3: asset("/decor/chrome-accent-3.png"),
+  accent4: asset("/decor/chrome-accent-4.png"),
+  accent5: asset("/decor/chrome-accent-5.png"),
 } as const;
 
 export type BlobPlacement = {

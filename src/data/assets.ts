@@ -1,13 +1,15 @@
+import { asset } from "@/lib/asset";
+
 export const logoImages: Record<string, string> = {
-  starfall: "/projects/starfall.jpg",
-  lockcup: "/projects/lockcup.png",
-  rise: "/projects/rise.jpg",
+  starfall: asset("/projects/starfall.jpg"),
+  lockcup: asset("/projects/lockcup.png"),
+  rise: asset("/projects/rise.jpg"),
 };
 
 export const heroPhotos = [
-  "/hero/hero-1.png",
-  "/hero/hero-2.png",
-  "/hero/hero-3.png",
+  asset("/hero/hero-1.png"),
+  asset("/hero/hero-2.png"),
+  asset("/hero/hero-3.png"),
 ] as const;
 
-export const aboutPhoto = "/about/qws.png";
+export const aboutPhoto = asset("/about/qws.png");

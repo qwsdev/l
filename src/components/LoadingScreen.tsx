@@ -2,11 +2,12 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useEffect, useState, type ReactNode } from "react";
+import { asset } from "@/lib/asset";
 
 const letters = [
-  { src: "/loader/Q.png", delay: 0, scale: 1.1 },
-  { src: "/loader/W.png", delay: 0.18, scale: 1.28 },
-  { src: "/loader/S.png", delay: 0.36, scale: 0.88 },
+  { src: asset("/loader/Q.png"), delay: 0, scale: 1.1 },
+  { src: asset("/loader/W.png"), delay: 0.18, scale: 1.28 },
+  { src: asset("/loader/S.png"), delay: 0.36, scale: 0.88 },
 ];
 
 export function LoadingScreen({ children }: { children: ReactNode }) {

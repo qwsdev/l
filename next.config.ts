@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   devIndicators: false,
   outputFileTracingRoot: projectRoot,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
   images: {
     unoptimized: true,
     remotePatterns: [
